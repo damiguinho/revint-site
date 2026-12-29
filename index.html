@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ReVint: relist your Vinted items in one click</title>
+<meta name="description" content="Chrome extension for Vinted sellers. Copy your own listing into a new draft in one click and send discount offers to people who favourited your items.">
+<link rel="canonical" href="https://revint.aimpospot.com/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="ReVint: relist your Vinted items in one click">
+<meta property="og:description" content="Chrome extension for Vinted sellers. Copy your own listing into a new draft in one click and send discount offers to people who favourited your items.">
+<meta property="og:url" content="https://revint.aimpospot.com/">
+<meta property="og:image" content="https://revint.aimpospot.com/share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="logo.png">
+<link rel="stylesheet" href="base.css">
+<style>
+:root{color-scheme:dark;--bg:#0f172a;--ink:#f1f5f9;--muted:#a3b1c4;--line:#2a3750;--card:#162036;--link:#5eead4;--btn:#10b981;--btn-hover:#34d399;--btn-ink:#04211a;--focus:#fbbf24;--r:999px;--r2:20px}
+h1{font-weight:800}h1 em{font-style:normal;color:#34d399}
+.hero{background:radial-gradient(60rem 34rem at 0 0,#00606a,transparent 70%)}
+.hero .split{grid-template-columns:1.25fr .75fr;padding:40px 0 72px}
+.hero img.pop{border-radius:16px;width:100%;max-width:400px;margin-inline:auto}
+.copyrow{display:grid;grid-template-columns:1fr auto 1fr;gap:28px;align-items:center;margin-top:32px}
+.listing{border:1px solid var(--line);border-radius:20px;padding:24px;background:var(--card)}
+.listing.new{border-color:#10b981}
+.listing b{display:block;margin-bottom:12px}
+.listing dl{margin:0;display:grid;grid-template-columns:auto 1fr;gap:8px 18px}
+.listing dt{color:var(--muted)}.listing dd{margin:0}
+.arrow{width:44px;color:#34d399}
+.offers{background:#121c32}
+.offers ul{margin:22px 0 0;padding-left:1.15em}.offers li{margin:9px 0}
+.price-demo{font-variant-numeric:tabular-nums;border:1px solid var(--line);border-radius:20px;background:var(--card);padding:28px}
+.price-demo label{display:flex;justify-content:space-between;font-weight:600}
+.price-demo input{width:100%;accent-color:#10b981;margin:18px 0;height:28px}
+.price-demo .out{font-size:2.6rem;font-weight:800;letter-spacing:-.02em}
+.price-demo s{color:var(--muted);font-size:1.3rem;font-weight:400;margin-left:10px}
+@media(max-width:820px){.hero .split{grid-template-columns:1fr;padding:20px 0 48px}.copyrow{grid-template-columns:1fr;gap:16px}.arrow{transform:rotate(90deg);margin-inline:auto}}
+</style>
+</head>
+<body>
+<div class="hero">
+<header class="wrap top"><a class="brand" href="./"><img src="logo.png" alt="" width="34" height="34">ReVint</a><nav aria-label="Page"><a href="#relist">Relist</a><a href="#offers">Offers</a><a href="#pricing">Pricing</a></nav></header>
+<div class="wrap split">
+<div>
+<h1>Relist your Vinted item in <em>one click</em></h1>
+<p class="lead">ReVint copies your own listing into a new draft, photos included. Then it helps you send a discount to the people who favourited it.</p>
+<div class="cta"><a class="btn" href="https://chromewebstore.google.com/detail/hopphnmbkjpdkmfeijalfbcifakamdma">Add to Chrome for free</a><a href="https://youtu.be/InmWj_co_00">Watch it work</a></div>
+<p class="small muted">Your first 5 actions are free.</p>
+</div>
+<img class="pop" src="popup.webp" width="421" height="702" alt="The ReVint popup, with a Relist this item button and a discount slider set to 15%">
+</div></div>
+<main>
+<section id="relist"><div class="wrap">
+<h2>No more retyping, no more uploading photos again</h2>
+<p class="muted">Open one of your items and press the ReVint button. You check the draft and publish it yourself.</p>
+<div class="copyrow">
+<div class="listing"><b>Your current listing</b><dl><dt>Title</dt><dd>Denim jacket, size M</dd><dt>Price</dt><dd>€20.00</dd><dt>Photos</dt><dd>5</dd><dt>Text</dt><dd>Worn twice, no marks…</dd></dl></div>
+<svg class="arrow" viewBox="0 0 44 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12h38M30 3l10 9-10 9"/></svg>
+<div class="listing new"><b>New draft, already filled in</b><dl><dt>Title</dt><dd>Denim jacket, size M</dd><dt>Price</dt><dd>€20.00</dd><dt>Photos</dt><dd>5</dd><dt>Text</dt><dd>Worn twice, no marks…</dd></dl></div>
+</div>
+<p class="small muted">Example listing. Vinted may ask you to confirm a few details, such as the category, before you publish.</p>
+</div></section>
+<section class="offers" id="offers"><div class="wrap split">
+<div>
+<h2>Send an offer to people who already like it</h2>
+<ul><li>Choose a discount from 5% to 50%</li><li>Set how many offers to send each time</li><li>Follow the progress and stop whenever you want</li></ul>
+<p>ReVint remembers who already got an offer, so the same person is not contacted twice.</p>
+</div>
+<div class="price-demo"><label for="d">Discount <span id="dv">15%</span></label><input id="d" type="range" min="5" max="50" value="15"><div class="out" aria-live="polite"><span id="p">€17.00</span><s>€20.00</s></div><p class="small muted">What a buyer would see on a €20 item.</p></div>
+</div></section>
+<section><div class="wrap">
+<h2>It runs in your browser, and nowhere else</h2>
+<p>ReVint has no servers. It never sees your Vinted password, and your listings and messages are not sent to anyone. It only relists items from your own account.</p>
+<p>It works on Vinted in Portugal, Spain, France, Italy, the UK, Germany, the Netherlands, Belgium and Poland, in English, Portuguese, French and Spanish.</p>
+</div></section>
+<section id="pricing" style="padding-top:0"><div class="wrap">
+<h2>Pricing</h2>
+<div class="plans">
+<div class="plan"><h3>Free</h3><p class="price">€0</p><ul><li>5 actions to try it. One relist or one round of offers counts as one</li><li>All features included</li></ul></div>
+<div class="plan"><h3>PRO</h3><p class="price">€3.99 <small>a month, or €29 a year</small></p><ul><li>Unlimited relists and offers</li><li>Cancel any time</li></ul></div>
+</div></div></section>
+<section style="padding-top:0"><div class="wrap"><div class="faq">
+<h2>Questions</h2>
+<details><summary>Does it publish the new listing for me?</summary><p>No. It prepares a draft. You review it and decide when to publish.</p></details>
+<details><summary>What happens to my old listing?</summary><p>ReVint copies it to a new draft. Check your wardrobe after publishing, so you don’t keep the same item listed twice.</p></details>
+<details><summary>Does Vinted allow this?</summary><p>ReVint is an independent tool. Tools that automate actions may be restricted by Vinted’s terms, so read them and use ReVint in moderation, at your own discretion.</p></details>
+<details><summary>Does it work on my phone?</summary><p>No. It is a Chrome extension for computers.</p></details>
+</div></div></section>
+</main>
+<footer><div class="wrap"><p>Made by David Amiguinho in Portugal. <a href="mailto:david.amiguinho@gmail.com">Contact</a> · <a href="https://damiguinho.github.io/revint-privacy/">Privacy policy</a></p><p>ReVint is an independent tool and is not affiliated with, endorsed by or sponsored by Vinted.</p></div></footer>
+<script>
+const d=document.getElementById('d');d.addEventListener('input',()=>{document.getElementById('dv').textContent=d.value+'%';document.getElementById('p').textContent='€'+(20*(1-d.value/100)).toFixed(2)});
+</script>
+</body></html>
